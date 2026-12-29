@@ -1,0 +1,33 @@
+{
+ "n": 6083,
+ "name": "Urban History & Heritage Chronicler",
+ "function": "Diary of walks through the historic center",
+ "palette": "#ffb86b",
+ "layout": "diary-column",
+ "port": 60830,
+ "defaults": [
+  52.0,
+  13.0,
+  2.0,
+  12.0
+ ],
+ "result": [
+  39.0,
+  3.25,
+  37.0,
+  25.0
+ ],
+ "inputs": [
+  "Walks to record in the diary",
+  "Already recorded",
+  "Walks recorded per week",
+  "Weeks of diary"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 20 h52 a6 6 0 0 1 6 6 v74 H40 a6 6 0 0 1-6-6z\" fill=\"none\" stroke=\"#ffb86b\" stroke-width=\"6\"/><path d=\"M48 44 h30 M48 62 h30 M48 80 h20\" stroke=\"#ffb86b\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
